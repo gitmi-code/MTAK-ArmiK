@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Infografis web interaktif bergaya Frutiger Aero mengenai 6 muatan KLHS dalam RPJMD Kabupaten Karanganyar Tahun 2025–2029 beserta pemetaan SDGs dan rekomendasi prioritas. Disusun oleh Armi Khasanah (NIT 24335672, Kelas L, D4 Pertanahan Politeknik Agraria STPN)." />
+  <title>6 Muatan KLHS Kabupaten Karanganyar 2025–2029 | Frutiger Aero Web Infografis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip Link Aksesibilitas -->
+  <a class="skip-link" href="#overview">Loncat ke konten utama</a>
+
+  <!-- Lapisan Latar Frutiger Aero (Langit, Sinar, Awan, Gelembung, Ikan, Kupu-kupu, Rumput) -->
+  <div class="aero-backdrop" aria-hidden="true">
+    <div class="sun-glow"></div>
+    <div class="lens-flare flare-1"></div>
+    <div class="lens-flare flare-2"></div>
+    <div class="light-rays"></div>
+
+    <!-- Awan Parallax -->
+    <div class="clouds-layer" id="clouds-layer">
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      <div class="cloud cloud-4"></div>
+    </div>
+
+    <!-- Kontainer Gelembung Dinamis -->
+    <div class="bubbles-layer" id="bubbles-layer"></div>
+
+    <!-- Dekorasi Ikan Tropis & Kupu-kupu SVG -->
+    <svg class="deco-fish fish-clown" viewBox="0 0 120 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="clownBody" x1="0" y1="0" x2="120" y2="68">
+          <stop offset="0%" stop-color="#ffab40"/>
+          <stop offset="55%" stop-color="#ff6d00"/>
+          <stop offset="100%" stop-color="#e65100"/>
+        </linearGradient>
+        <linearGradient id="finGloss" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="rgba(255,255,255,0.85)"/>
+          <stop offset="100%" stop-color="rgba(255,255,255,0.05)"/>
+        </linearGradient>
+      </defs>
+      <path d="M92 34L116 14C118 24 118 44 116 54L92 34Z" fill="url(#clownBody)" stroke="#fff" stroke-width="2" stroke-opacity="0.7"/>
+      <ellipse cx="52" cy="34" rx="44" ry="23" fill="url(#clownBody)" stroke="#fff" stroke-width="2" stroke-opacity="0.8"/>
+      <path d="M36 12C40 24 40 44 36 56" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity="0.92"/>
+      <path d="M62 12C66 25 66 43 62 56" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="0.9"/>
+      <path d="M84 18C86 28 86 40 84 50" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+      <ellipse cx="48" cy="21" rx="28" ry="8" fill="url(#finGloss)"/>
+      <circle cx="24" cy="29" r="5" fill="#062235"/>
+      <circle cx="22.5" cy="27.5" r="2" fill="#fff"/>
+    </svg>
+
+    <svg class="deco-fish fish-tang" viewBox="0 0 116 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="tangBody" x1="0" y1="0" x2="116" y2="66">
+          <stop offset="0%" stop-color="#40c4ff"/>
+          <stop offset="60%" stop-color="#0277bd"/>
+          <stop offset="100%" stop-color="#01579b"/>
+        </linearGradient>
+      </defs>
+      <path d="M88 33L112 15C114 26 114 40 112 51L88 33Z" fill="#ffd600" stroke="#fff" stroke-width="1.8" stroke-opacity="0.8"/>
+      <ellipse cx="50" cy="33" rx="42" ry="22" fill="url(#tangBody)" stroke="#fff" stroke-width="2" stroke-opacity="0.78"/>
+      <path d="M22 25C44 12 68 18 82 32C66 26 48 25 22 33" fill="#072136" opacity="0.55"/>
+      <ellipse cx="45" cy="19" rx="25" ry="7" fill="rgba(255,255,255,0.48)"/>
+      <circle cx="23" cy="29" r="4.5" fill="#051e30"/>
+      <circle cx="21.5" cy="27.5" r="1.8" fill="#fff"/>
+    </svg>
+
+    <svg class="deco-butterfly" viewBox="0 0 80 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="wingA" cx="30%" cy="30%" r="80%">
+          <stop offset="0%" stop-color="#e0f7fa"/>
+          <stop offset="55%" stop-color="#00e5ff"/>
+          <stop offset="100%" stop-color="#0288d1"/>
+        </radialGradient>
+      </defs>
+      <path d="M40 34C22 6 4 12 10 30C13 38 28 38 40 34Z" fill="url(#wingA)" stroke="#fff" stroke-width="1.5" opacity="0.85"/>
+      <path d="M40 34C58 6 76 12 70 30C67 38 52 38 40 34Z" fill="url(#wingA)" stroke="#fff" stroke-width="1.5" opacity="0.85"/>
+      <path d="M40 36C24 40 16 56 26 60C35 63 38 48 40 36Z" fill="#80deea" stroke="#fff" stroke-width="1.3" opacity="0.82"/>
+      <path d="M40 36C56 40 64 56 54 60C45 63 42 48 40 36Z" fill="#80deea" stroke="#fff" stroke-width="1.3" opacity="0.82"/>
+      <ellipse cx="40" cy="36" rx="2.8" ry="11" fill="#0a3952"/>
+    </svg>
+
+    <!-- Cakrawala Rumput & Percikan Air di Bawah -->
+    <div class="grass-horizon" id="grass-horizon">
+      <svg class="wave-water" viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,45 C220,95 430,0 720,48 C1010,96 1210,12 1440,50 L1440,120 L0,120 Z" fill="rgba(0,229,255,0.28)"/>
+        <path d="M0,62 C260,20 510,104 790,54 C1060,6 1280,82 1440,46 L1440,120 L0,120 Z" fill="rgba(255,255,255,0.22)"/>
+      </svg>
+      <svg class="wave-grass" viewBox="0 0 1440 140" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="grassGradBack" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#9ccc65"/>
+            <stop offset="100%" stop-color="#558b2f"/>
+          </linearGradient>
+          <linearGradient id="grassGradFront" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7cb342"/>
+            <stop offset="100%" stop-color="#33691e"/>
+          </linearGradient>
+        </defs>
+        <path d="M0,46 C280,8 560,84 860,36 C1120,-4 1280,58 1440,30 L1440,140 L0,140 Z" fill="url(#grassGradBack)"/>
+        <path d="M0,74 C240,110 520,34 780,76 C1050,118 1260,48 1440,70 L1440,140 L0,140 Z" fill="url(#grassGradFront)"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Navbar Sticky Glassmorphism -->
+  <nav class="aero-nav" id="aero-nav" aria-label="Navigasi utama">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Kembali ke atas - KLHS Karanganyar">
+        <span class="vista-orb" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="24" height="24" fill="none">
+            <circle cx="18" cy="18" r="14" fill="url(#navOrbG)"/>
+            <defs>
+              <radialGradient id="navOrbG" cx="35%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="#e0f7fa"/>
+                <stop offset="50%" stop-color="#29b6f6"/>
+                <stop offset="100%" stop-color="#1b5e20"/>
+              </radialGradient>
+            </defs>
+            <path d="M9 22C13 15 21 15 27 22C24 27 12 28 9 22Z" fill="#7cb342"/>
+            <ellipse cx="18" cy="11" rx="8" ry="4" fill="rgba(255,255,255,0.65)"/>
+          </svg>
+        </span>
+        <span class="brand-text">KLHS <strong>Karanganyar</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#detail-muatan" data-tab-jump="dddtlh">DDDTLH</a></li>
+        <li><a href="#detail-muatan" data-tab-jump="resiko">RESIKO</a></li>
+        <li><a href="#detail-muatan" data-tab-jump="je">JE</a></li>
+        <li><a href="#detail-muatan" data-tab-jump="sda">SDA</a></li>
+        <li><a href="#detail-muatan" data-tab-jump="pi">PI</a></li>
+        <li><a href="#detail-muatan" data-tab-jump="kehati">KEHATI</a></li>
+        <li><a href="#peta">Peta</a></li>
+        <li><a href="#grafik">Grafik</a></li>
+        <li><a href="#nexus">Nexus</a></li>
+        <li><a href="#sdgs">SDGs</a></li>
+        <li><a href="#rekomendasi">Rekomendasi</a></li>
+      </ul>
+    </div>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-kicker glass-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Tugas Individu · Analisis Kebijakan Lingkungan &amp; Tata Ruang
+        </div>
+
+        <h1 class="chrome-title" data-text="6 MUATAN KLHS KARANGANYAR">
+          6 MUATAN KLHS<br />KARANGANYAR
+        </h1>
+
+        <p class="hero-subtitle glass-pill-soft">
+          Analisis Muatan KLHS dalam RPJMD Kabupaten Karanganyar 2025–2029
+        </p>
+
+        <p class="hero-tagline">
+          Menuju Pembangunan Berkelanjutan Berbasis Daya Dukung Lingkungan &amp; SDGs
+        </p>
+
+        <div class="badge-strip" role="list" aria-label="Dasar hukum dan dokumen rujukan">
+          <span class="aero-badge" role="listitem">Perda No. 5/2025</span>
+          <span class="aero-badge" role="listitem">Permendagri 7/2018</span>
+          <span class="aero-badge" role="listitem">D3TLH 2022</span>
+          <span class="aero-badge" role="listitem">Permen LH 17/2009</span>
+          <span class="aero-badge" role="listitem">RAD TPB/SDGs</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#overview" class="btn-glossy btn-primary">Jelajahi 6 Muatan ↓</a>
+          <a href="#peta" class="btn-glossy btn-green">Peta 17 Kecamatan</a>
+        </div>
+
+        <!-- Identitas Penyusun -->
+        <div class="identity-strip glass-card-mini" aria-label="Identitas penyusun">
+          <div class="id-avatar" aria-hidden="true">AK</div>
+          <div class="id-meta">
+            <strong>Armi Khasanah</strong> · NIT <span>24335672</span> · Kelas <span>L</span>
+            <small>Program Studi D4 Pertanahan — Politeknik Agraria STPN (TA 2025/2026)</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ilustrasi Hero Globe Frutiger Aero -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="globe-halo"></div>
+        <div class="hero-orb-stage">
+          <svg class="hero-globe" viewBox="0 0 280 280" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="glassSphere" cx="34%" cy="28%" r="72%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+                <stop offset="28%" stop-color="#b3e5fc" stop-opacity="0.88"/>
+                <stop offset="68%" stop-color="#039be5" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#01579b" stop-opacity="0.96"/>
+              </radialGradient>
+              <linearGradient id="landGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#c5e1a5"/>
+                <stop offset="50%" stop-color="#7cb342"/>
+                <stop offset="100%" stop-color="#33691e"/>
+              </linearGradient>
+              <linearGradient id="glossArc" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+              </linearGradient>
+              <clipPath id="sphereClip">
+                <circle cx="140" cy="140" r="108"/>
+              </clipPath>
+            </defs>
+            <!-- Bayangan Dasar -->
+            <ellipse cx="140" cy="258" rx="88" ry="14" fill="rgba(1,87,155,0.28)"/>
+            <!-- Cincin Orbit -->
+            <ellipse cx="140" cy="146" rx="132" ry="42" transform="rotate(-14 140 146)" stroke="rgba(255,255,255,0.68)" stroke-width="3" fill="none"/>
+            <circle cx="264" cy="116" r="9" fill="#00e5ff" stroke="#fff" stroke-width="2"/>
+            <!-- Bola Utama -->
+            <circle cx="140" cy="140" r="108" fill="url(#glassSphere)" stroke="rgba(255,255,255,0.85)" stroke-width="3"/>
+            <g clip-path="url(#sphereClip)">
+              <!-- Garis Lintasan Bumi -->
+              <ellipse cx="140" cy="140" rx="108" ry="38" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" fill="none"/>
+              <ellipse cx="140" cy="140" rx="58" ry="108" stroke="rgba(255,255,255,0.22)" stroke-width="1.5" fill="none"/>
+              <!-- Pulau / Lanskap Hijau -->
+              <path d="M52 152C76 122 108 118 134 134C158 148 182 110 218 124C244 135 256 178 242 216C198 256 90 264 46 206C38 188 40 166 52 152Z" fill="url(#landGrad)" opacity="0.92"/>
+              <path d="M98 118L130 68L154 102L174 78L204 120Z" fill="#558b2f" opacity="0.85"/>
+              <path d="M126 74L130 68L142 84C135 88 128 86 126 74Z" fill="#e8f5e9" opacity="0.9"/>
+              <!-- Tetesan & Refleksi Atas -->
+              <ellipse cx="116" cy="84" rx="68" ry="34" fill="url(#glossArc)" transform="rotate(-12 116 84)"/>
+            </g>
+            <!-- Satelit Ikon Daun -->
+            <g transform="translate(26,56)">
+              <circle cx="20" cy="20" r="19" fill="rgba(255,255,255,0.55)" stroke="#fff" stroke-width="2"/>
+              <path d="M11 27C13 15 22 10 30 11C29 21 23 28 11 27Z" fill="#66bb6a"/>
+              <path d="M12 26L25 14" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+            </g>
+            <!-- Satelit Ikon Air -->
+            <g transform="translate(216,174)">
+              <circle cx="22" cy="22" r="20" fill="rgba(255,255,255,0.55)" stroke="#fff" stroke-width="2"/>
+              <path d="M22 10C15 20 13 24 13 28A9 9 0 0 0 31 28C31 24 29 20 22 10Z" fill="#00b0ff"/>
+              <ellipse cx="18.5" cy="26" rx="2.5" ry="4" fill="rgba(255,255,255,0.7)"/>
+            </g>
+          </svg>
+          <div class="floating-stat stat-top glass-card-mini">
+            <span class="stat-val">17</span>
+            <span class="stat-lbl">Kecamatan</span>
+          </div>
+          <div class="floating-stat stat-mid glass-card-mini">
+            <span class="stat-val">6</span>
+            <span class="stat-lbl">Muatan KLHS</span>
+          </div>
+          <div class="floating-stat stat-bot glass-card-mini">
+            <span class="stat-val">7</span>
+            <span class="stat-lbl">SDGs Terkait</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pendahuluan Singkat (Vista Window) -->
+    <div class="container reveal">
+      <div class="vista-window intro-window">
+        <div class="vista-titlebar">
+          <div class="vista-title">
+            <span class="titlebar-icon" aria-hidden="true">i</span>
+            Pendahuluan · Peran Strategis KLHS dalam RPJMD 2025–2029
+          </div>
+          <div class="vista-controls" aria-hidden="true">
+            <span class="win-btn">—</span>
+            <span class="win-btn">□</span>
+            <span class="win-btn win-close">×</span>
+          </div>
+        </div>
+        <div class="vista-body intro-grid">
+          <div class="intro-item">
+            <h3>Definisi KLHS</h3>
+            <p>Rangkaian analisis yang <strong>sistematis, menyeluruh, dan partisipatif</strong> untuk memastikan prinsip pembangunan berkelanjutan telah menjadi dasar dan terintegrasi dalam kebijakan, rencana, dan/atau program (KRP).</p>
+          </div>
+          <div class="intro-item">
+            <h3>Amanat Regulasi</h3>
+            <p>Kewajiban penyusunan KLHS untuk dokumen RPJMD diatur dalam <strong>Permendagri Nomor 7 Tahun 2018</strong> tentang Pembuatan dan Pelaksanaan KLHS dalam Penyusunan RPJMD.</p>
+          </div>
+          <div class="intro-item">
+            <h3>Mandat Perda Karanganyar</h3>
+            <p><strong>Perda No. 5 Tahun 2025</strong> menegaskan bahwa dokumen RPJMD <em>“diselaraskan dengan hasil rekomendasi dari dokumen KLHS”</em>, dan isu strategis, strategi, serta arah kebijakan mendasarkan salah satunya pada rekomendasi KLHS.</p>
+          </div>
+          <div class="intro-item">
+            <h3>Basis Substantif</h3>
+            <p>Keenam muatan KLHS <strong>bukan sekadar lampiran formalitas</strong>, melainkan basis substantif perumusan isu strategis, tujuan, sasaran, strategi, dan arah kebijakan pembangunan daerah lima tahun ke depan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION A — Overview 6 Muatan -->
+    <section class="section" id="overview" aria-labelledby="heading-overview">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION A · RINGKASAN</span>
+          <h2 id="heading-overview" class="section-title">Overview 6 Muatan KLHS</h2>
+          <p class="section-desc">Pilih salah satu kartu muatan untuk langsung membuka analisis data kuantitatif dan rekomendasinya pada bagian detail.</p>
+        </div>
+        <div class="overview-grid" id="overview-grid" role="list">
+          <!-- Dirender dinamis oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION B — Detail 6 Muatan (Tab / Accordion Interaktif) -->
+    <section class="section" id="detail-muatan" aria-labelledby="heading-detail">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION B · ANALISIS MENDALAM</span>
+          <h2 id="heading-detail" class="section-title">Detail Keenam Muatan KLHS</h2>
+          <p class="section-desc">Seluruh angka dan temuan bersumber langsung dari lampiran teknokratik RPJMD Kabupaten Karanganyar 2025–2029 (Perda No. 5/2025) dan Dokumen D3TLH 2022.</p>
+        </div>
+
+        <div class="vista-window detail-window reveal">
+          <div class="vista-titlebar">
+            <div class="vista-title">
+              <span class="titlebar-icon" aria-hidden="true">◆</span>
+              Explorer Muatan KLHS — RPJMD Karanganyar 2025–2029
+            </div>
+            <div class="vista-controls" aria-hidden="true">
+              <span class="win-btn">—</span>
+              <span class="win-btn">□</span>
+              <span class="win-btn win-close">×</span>
+            </div>
+          </div>
+
+          <div class="vista-body">
+            <!-- Tab Navigasi 6 Muatan -->
+            <div class="muatan-tablist" id="muatan-tablist" role="tablist" aria-label="Pilih muatan KLHS">
+              <!-- Dirender dinamis oleh script.js -->
+            </div>
+
+            <!-- Panel Konten / Accordion Mobile -->
+            <div class="muatan-panels" id="muatan-panels">
+              <!-- Dirender dinamis oleh script.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C — Peta Interaktif 17 Kecamatan -->
+    <section class="section" id="peta" aria-labelledby="heading-peta">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION C · SEBARAN SPASIAL</span>
+          <h2 id="heading-peta" class="section-title">Peta Interaktif 17 Kecamatan</h2>
+          <p class="section-desc">Kombinasi peta administrasi resmi dengan filter interaktif status daya dukung lahan permukiman serta ringkasan kerentanan lintas muatan per kecamatan.</p>
+        </div>
+
+        <div class="vista-window map-window reveal">
+          <div class="vista-titlebar">
+            <div class="vista-title">
+              <span class="titlebar-icon" aria-hidden="true">◈</span>
+              Peta Administrasi &amp; Status DDDTLH — Kabupaten Karanganyar
+            </div>
+            <div class="vista-controls" aria-hidden="true">
+              <span class="win-btn">—</span>
+              <span class="win-btn">□</span>
+              <span class="win-btn win-close">×</span>
+            </div>
+          </div>
+
+          <div class="vista-body map-layout">
+            <!-- Bingkai Peta PetaAdminKra.png -->
+            <div class="map-image-panel">
+              <div class="map-viewport" id="map-viewport">
+                <img
+                  src="PetaAdminKra.png"
+                  alt="Peta Administrasi Kabupaten Karanganyar skala 1:250.000 oleh Armi Khasanah (NIT 24335672, Kelas L)"
+                  id="map-img"
+                  loading="lazy"
+                />
+                <div class="map-fallback" id="map-fallback" hidden>
+                  <p><strong>File <code>PetaAdminKra.png</code> belum ditemukan di folder yang sama.</strong></p>
+                  <p>Letakkan file peta <code>PetaAdminKra.png</code> sejajar dengan <code>index.html</code> agar peta tampil di sini.</p>
+                </div>
+                <button type="button" class="btn-zoom-map" id="btn-zoom-map" aria-label="Perbesar Peta Administrasi Kabupaten Karanganyar">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/>
+                  </svg>
+                  Perbesar Peta
+                </button>
+              </div>
+              <p class="map-caption">
+                Sumber peta: <code>PetaAdminKra.png</code> — Peta Administrasi Kabupaten Karanganyar (UTM Zone 49S, 1:250.000), dibuat oleh Armi Khasanah (NIT 24335672, Kelas L, Politeknik Agraria STPN).
+              </p>
+            </div>
+
+            <!-- Panel Kontrol Interaktif 17 Kecamatan -->
+            <div class="kecamatan-panel">
+              <div class="map-stats-row">
+                <div class="mini-counter counter-all">
+                  <span class="c-num" id="count-all">17</span>
+                  <span class="c-lbl">Total Kec.</span>
+                </div>
+                <div class="mini-counter counter-warn">
+                  <span class="c-num" id="count-warn">8</span>
+                  <span class="c-lbl">Terlampaui</span>
+                </div>
+                <div class="mini-counter counter-ok">
+                  <span class="c-num" id="count-ok">9</span>
+                  <span class="c-lbl">Tidak Terlampaui</span>
+                </div>
+              </div>
+
+              <!-- Filter Toggle -->
+              <div class="filter-group" role="group" aria-label="Filter status kecamatan">
+                <button type="button" class="filter-btn active" data-filter="semua" aria-pressed="true">Semua (17)</button>
+                <button type="button" class="filter-btn filter-btn-warn" data-filter="terlampaui" aria-pressed="false">Terlampaui (8)</button>
+                <button type="button" class="filter-btn filter-btn-ok" data-filter="aman" aria-pressed="false">Tidak Terlampaui (9)</button>
+              </div>
+
+              <!-- Legend -->
+              <div class="map-legend">
+                <span class="legend-item"><i class="dot dot-warn"></i> Terlampaui (defisit lahan layak huni)</span>
+                <span class="legend-item"><i class="dot dot-ok"></i> Tidak terlampaui (permukiman)</span>
+              </div>
+
+              <!-- Grid 17 Tombol Kecamatan -->
+              <div class="kecamatan-grid" id="kecamatan-grid" aria-label="Daftar interaktif 17 kecamatan">
+                <!-- Dirender dinamis oleh script.js -->
+              </div>
+
+              <!-- Kartu Detail Kecamatan Aktif -->
+              <div class="kec-detail-box" id="kec-detail-box" aria-live="polite">
+                <div class="kec-detail-placeholder">
+                  Arahkan kursor atau klik salah satu nama kecamatan di atas untuk melihat status DDDTLH dan keterkaitan lintas muatan (RESIKO, JE, Air, Lahan VI–VII).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION D — Grafik Animasi -->
+    <section class="section" id="grafik" aria-labelledby="heading-grafik">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION D · VISUALISASI DATA</span>
+          <h2 id="heading-grafik" class="section-title">Grafik Kuantitatif KLHS</h2>
+          <p class="section-desc">Seluruh batang dan garis grafik dianimasikan otomatis saat memasuki layar menggunakan <em>IntersectionObserver</em> — tanpa library eksternal berat.</p>
+        </div>
+
+        <div class="charts-grid" id="charts-grid">
+          <!-- Chart 1: Permukiman -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-blue">DDDTLH · Lahan</span>
+              <h3>Kebutuhan Lahan Permukiman</h3>
+              <p class="chart-sub">Standar 26,67 m²/jiwa (2022 vs Proyeksi 2029)</p>
+            </div>
+            <div class="bar-chart" data-chart="permukiman">
+              <div class="bar-row">
+                <span class="bar-label">2022</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-sky" data-width="89.11">
+                    <span class="bar-value">3.462 Ha</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">2029</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-warn" data-width="100">
+                    <span class="bar-value">3.885 Ha</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-note">Kenaikan <strong>+423 Ha</strong> · 5.281,01 Ha permukiman eksisting berada di lahan tidak layak.</p>
+          </article>
+
+          <!-- Chart 2: Kebutuhan Air -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-cyan">DDDTLH · Air</span>
+              <h3>Kebutuhan Air Tahunan</h3>
+              <p class="chart-sub">Proyeksi lonjakan <strong class="pill-inline-up">+9,44%</strong></p>
+            </div>
+            <div class="bar-chart" data-chart="air-kebutuhan">
+              <div class="bar-row">
+                <span class="bar-label">2022</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-sky" data-width="91.37">
+                    <span class="bar-value">2,01 M m³</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">2029</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-cyan" data-width="100">
+                    <span class="bar-value">2,20 M m³</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-note">Tepatnya 2.014.475.533 m³/th → 2.204.623.860 m³/th (tertinggi naik: Jumapolo &amp; Jumantono).</p>
+          </article>
+
+          <!-- Chart 3: Distribusi Air -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-cyan">Ketimpangan Air</span>
+              <h3>Distribusi Ketersediaan Air</h3>
+              <p class="chart-sub">Total ketersediaan kabupaten: 18,57 miliar m³</p>
+            </div>
+            <div class="bar-chart" data-chart="air-dist">
+              <div class="bar-row">
+                <span class="bar-label">Ngargoyoso</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-ok" data-width="100">
+                    <span class="bar-value">12,13%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Colomadu</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-warn" data-width="8.9">
+                    <span class="bar-value-out">1,08%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-note">Gabungan <strong>Ngargoyoso + Jatiyoso &gt;23%</strong> ketersediaan air, kontras dengan Colomadu (1,08%).</p>
+          </article>
+
+          <!-- Chart 4: Indeks Risiko Bencana BNPB (SVG Line + Bar) -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-warn">RESIKO · BNPB</span>
+              <h3>Indeks Risiko Bencana</h3>
+              <p class="chart-sub">Tren membaik 2020–2024, tetapi masih kategori tinggi</p>
+            </div>
+            <div class="svg-chart-wrap" id="irb-chart-wrap">
+              <svg class="line-chart-svg" viewBox="0 0 360 170" role="img" aria-label="Grafik garis dan batang Indeks Risiko Bencana BNPB: 2020-2021 sebesar 108,03, 2023 sebesar 102,77, dan 2024 sebesar 87,71">
+                <defs>
+                  <linearGradient id="irbBarGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="rgba(255,112,67,0.85)"/>
+                    <stop offset="100%" stop-color="rgba(255,183,77,0.38)"/>
+                  </linearGradient>
+                </defs>
+                <!-- Grid horizontal -->
+                <line x1="36" y1="24" x2="334" y2="24" stroke="rgba(7,41,64,0.12)" stroke-dasharray="4 4"/>
+                <line x1="36" y1="74" x2="334" y2="74" stroke="rgba(7,41,64,0.12)" stroke-dasharray="4 4"/>
+                <line x1="36" y1="126" x2="334" y2="126" stroke="rgba(7,41,64,0.22)"/>
+                <!-- Bars -->
+                <rect class="irb-bar" x="62" y="28" width="44" height="98" rx="8" fill="url(#irbBarGrad)" data-y="28" data-h="98"/>
+                <rect class="irb-bar" x="158" y="38" width="44" height="88" rx="8" fill="url(#irbBarGrad)" data-y="38" data-h="88"/>
+                <rect class="irb-bar" x="254" y="64" width="44" height="62" rx="8" fill="url(#irbBarGrad)" data-y="64" data-h="62"/>
+                <!-- Line -->
+                <polyline class="irb-line" points="84,28 180,38 276,64" fill="none" stroke="#d84315" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Nodes -->
+                <circle class="irb-dot" cx="84" cy="28" r="6" fill="#fff" stroke="#d84315" stroke-width="3"/>
+                <circle class="irb-dot" cx="180" cy="38" r="6" fill="#fff" stroke="#d84315" stroke-width="3"/>
+                <circle class="irb-dot" cx="276" cy="64" r="6" fill="#fff" stroke="#d84315" stroke-width="3"/>
+                <!-- Labels -->
+                <text x="84" y="16" text-anchor="middle" class="svg-val">108,03</text>
+                <text x="180" y="26" text-anchor="middle" class="svg-val">102,77</text>
+                <text x="276" y="52" text-anchor="middle" class="svg-val">87,71</text>
+                <text x="84" y="148" text-anchor="middle" class="svg-lbl">2020–2021</text>
+                <text x="180" y="148" text-anchor="middle" class="svg-lbl">2023</text>
+                <text x="276" y="148" text-anchor="middle" class="svg-lbl">2024</text>
+              </svg>
+            </div>
+            <p class="chart-note">Rawan gerakan tanah (Ngargoyoso, Tawangmangu, Jatiyoso), banjir, dan puting beliung.</p>
+          </article>
+
+          <!-- Chart 5: Emisi GRK -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-green">PI · Iklim</span>
+              <h3>Emisi GRK Kumulatif</h3>
+              <p class="chart-sub">Satuan ton CO₂e (naik pada 2023–2024)</p>
+            </div>
+            <div class="bar-chart" data-chart="grk">
+              <div class="bar-row">
+                <span class="bar-label">2020</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-ok" data-width="82.43">
+                    <span class="bar-value">1.575,90</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">2023–24</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-warn" data-width="100">
+                    <span class="bar-value">1.911,83</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-note">Perlu <em>low carbon development</em>, infrastruktur hijau, dan target tahunan terukur.</p>
+          </article>
+
+          <!-- Chart 6: Jasa Ekosistem -->
+          <article class="glass-card chart-card reveal">
+            <div class="chart-head">
+              <span class="chart-chip chip-leaf">JE · Ekosistem</span>
+              <h3>Jasa Ekosistem Budaya &amp; Ruang Hidup</h3>
+              <p class="chart-sub">Persentase luas wilayah Kabupaten Karanganyar</p>
+            </div>
+            <div class="bar-chart" data-chart="je">
+              <div class="bar-row">
+                <span class="bar-label">Tinggi</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-leaf" data-width="100">
+                    <span class="bar-value">49,37%</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bar-row">
+                <span class="bar-label">Sedang</span>
+                <div class="bar-track">
+                  <div class="bar-fill fill-sky" data-width="47.09">
+                    <span class="bar-value">23,25%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="chart-note">Kelas tinggi <strong>39.328,87 Ha</strong>; kelas sedang <strong>18.519,04 Ha</strong>. Penyedia pangan rendah di 3 kec.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION E — Nexus Lintas Muatan -->
+    <section class="section" id="nexus" aria-labelledby="heading-nexus">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION E · KETERKAITAN SISTEM</span>
+          <h2 id="heading-nexus" class="section-title">Nexus Lintas Muatan &amp; Analisis Kritis</h2>
+          <p class="section-desc">Penurunan DDDTLH bukan isu berdiri sendiri, melainkan simpul (<em>nexus</em>) yang menghubungkan air bersih, infrastruktur, pencemaran, persampahan, dan risiko bencana.</p>
+        </div>
+
+        <!-- Diagram Hub Interaktif -->
+        <div class="glass-card nexus-card reveal">
+          <div class="nexus-stage" id="nexus-stage">
+            <button type="button" class="nexus-hub" id="nexus-hub" data-node="hub" aria-pressed="true">
+              <span class="hub-tag">SIMPUL UTAMA</span>
+              <strong>DDDTLH</strong>
+              <small>Daya Dukung &amp; Daya Tampung</small>
+            </button>
+            <button type="button" class="nexus-node node-1" data-node="air">Air Bersih &amp; Sanitasi</button>
+            <button type="button" class="nexus-node node-2" data-node="infra">Penyediaan Infrastruktur</button>
+            <button type="button" class="nexus-node node-3" data-node="limbah">Pencemaran Limbah</button>
+            <button type="button" class="nexus-node node-4" data-node="sampah">Persampahan</button>
+            <button type="button" class="nexus-node node-5" data-node="iklim">Iklim &amp; Risiko Bencana</button>
+          </div>
+          <div class="nexus-info" id="nexus-info" aria-live="polite">
+            <strong>Klik salah satu simpul di sekitar DDDTLH</strong> untuk menyorot keterkaitan langsung dengan temuan isu strategis KLHS Kabupaten Karanganyar.
+          </div>
+        </div>
+
+        <!-- Pola Spasial Berulang -->
+        <div class="hotspot-banner glass-card reveal">
+          <div class="hotspot-label">
+            <strong>Pola Spasial Berulang (Titik Kritis Lintas Muatan):</strong>
+            <span>Karakteristik fisik perbukitan/resapan berbenturan dengan tekanan wisata &amp; perkotaan Surakarta</span>
+          </div>
+          <div class="hotspot-chips">
+            <span class="chip-hot">Ngargoyoso</span>
+            <span class="chip-hot">Jatiyoso</span>
+            <span class="chip-hot">Tawangmangu</span>
+            <span class="chip-hot">Colomadu</span>
+          </div>
+        </div>
+
+        <!-- 5 Penyebab Penurunan DDDTLH -->
+        <div class="sub-block reveal">
+          <h3 class="sub-heading">5 Penyebab Penurunan DDDTLH (RPJMD 2025–2029)</h3>
+          <div class="causes-grid">
+            <div class="glass-card cause-item"><span class="cause-num">1</span><p>Meningkatnya alih fungsi lahan, pertumbuhan permukiman, dan aktivitas usaha di wilayah sensitif seperti Daerah Aliran Sungai (DAS).</p></div>
+            <div class="glass-card cause-item"><span class="cause-num">2</span><p>Belum optimalnya pengelolaan sampah dan limbah, baik domestik maupun industri.</p></div>
+            <div class="glass-card cause-item"><span class="cause-num">3</span><p>Kerusakan ekosistem dan berkurangnya Ruang Terbuka Hijau (RTH).</p></div>
+            <div class="glass-card cause-item"><span class="cause-num">4</span><p>Rendahnya kesadaran dan partisipasi masyarakat dalam perlindungan lingkungan.</p></div>
+            <div class="glass-card cause-item"><span class="cause-num">5</span><p>Keterbatasan sarana, prasarana, dan personel pengelola lingkungan.</p></div>
+          </div>
+        </div>
+
+        <!-- Tabel Isu Strategis KLHS Terkait -->
+        <div class="vista-window table-window reveal">
+          <div class="vista-titlebar">
+            <div class="vista-title">
+              <span class="titlebar-icon" aria-hidden="true">≡</span>
+              Tabel Keterkaitan Isu Strategis KLHS dengan Temuan DDDTLH
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="aero-table">
+              <thead>
+                <tr>
+                  <th>Isu Strategis KLHS</th>
+                  <th>Keterkaitan dengan Temuan DDDTLH</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Penurunan akses air bersih dan sanitasi yang layak &amp; berkelanjutan</strong></td>
+                  <td>Berkorelasi dengan distribusi ketersediaan air yang timpang antarkecamatan (Colomadu 1,08% vs Ngargoyoso 12,13%).</td>
+                </tr>
+                <tr>
+                  <td><strong>Rendahnya penyediaan infrastruktur</strong></td>
+                  <td>Terkait kebutuhan lahan permukiman yang terus meningkat sementara ketersediaan lahan layak huni terbatas di 8 kecamatan.</td>
+                </tr>
+                <tr>
+                  <td><strong>Pencemaran lingkungan (limbah industri, limbah domestik)</strong></td>
+                  <td>Menekan kapasitas tampung lahan dan air, memperburuk status “terlampaui” di kecamatan padat.</td>
+                </tr>
+                <tr>
+                  <td><strong>Persampahan</strong></td>
+                  <td>Pengelolaan sampah yang belum optimal mempercepat penurunan daya tampung lingkungan.</td>
+                </tr>
+                <tr>
+                  <td><strong>Perubahan Iklim dan Risiko Bencana</strong></td>
+                  <td>Kawasan perbukitan berstatus “tidak layak huni” (Ngargoyoso, Jatiyoso) rentan terhadap longsor dan erosi.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4 Poin Analisis Kritis -->
+        <div class="sub-block reveal">
+          <h3 class="sub-heading">Analisis dan Pembahasan Kritis (4 Temuan)</h3>
+          <div class="critique-grid">
+            <article class="glass-card critique-card">
+              <span class="crit-tag">Kritis 01</span>
+              <h4>Bias Angka Agregat Kabupaten</h4>
+              <p>Status agregat yang tampak “aman” menutupi disparitas tajam antarkecamatan: 8 dari 17 kecamatan terlampaui untuk permukiman dan 3 kecamatan konsisten defisit pangan.</p>
+            </article>
+            <article class="glass-card critique-card">
+              <span class="crit-tag">Kritis 02</span>
+              <h4>Benturan Fisik vs Tekanan Ekonomi</h4>
+              <p>Pola spasial berulang pada Ngargoyoso, Jatiyoso, Tawangmangu, dan Colomadu memperlihatkan benturan antara fungsi perbukitan/resapan dengan tarikan wisata dan perkotaan Surakarta.</p>
+            </article>
+            <article class="glass-card critique-card">
+              <span class="crit-tag">Kritis 03</span>
+              <h4>Celah Operasionalisasi Target</h4>
+              <p>Penyelarasan normatif KLHS dalam RPJMD sudah eksplisit, namun penerjemahan rekomendasi DDDTLH ke program dan target terukur per kecamatan belum sepenuhnya tegas.</p>
+            </article>
+            <article class="glass-card critique-card">
+              <span class="crit-tag">Kritis 04</span>
+              <h4>Kapasitas Kelembagaan</h4>
+              <p>Keterbatasan sarana, prasarana, dan personel membuktikan DDDTLH bukan hanya soal biofisik, tetapi juga kapasitas kelembagaan agar pengendalian ruang benar-benar efektif.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION F — Pemetaan SDGs (Bagian V Dokumen) -->
+    <section class="section" id="sdgs" aria-labelledby="heading-sdgs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION F · RAD TPB/SDGs</span>
+          <h2 id="heading-sdgs" class="section-title">Keterkaitan 6 Muatan KLHS dengan SDGs</h2>
+          <p class="section-desc">Dokumen RPJMD menegaskan bahwa KLHS disusun untuk memastikan <em>“mitigasi risiko lingkungan dan pencapaian tujuan SDGs”</em> serta diselaraskan dengan <strong>RAD TPB/SDGs</strong>.</p>
+        </div>
+
+        <!-- Prioritas Tier SDGs -->
+        <div class="sdg-tiers reveal">
+          <div class="glass-card tier-card tier-dominant">
+            <span class="tier-badge">Paling Dominan</span>
+            <strong>SDG 11 · SDG 13 · SDG 15</strong>
+            <p>Topografi perbukitan rawan bencana, tekanan alih fungsi lahan, dan tarikan pertumbuhan perkotaan yang bersinggungan dengan Kota Surakarta.</p>
+          </div>
+          <div class="glass-card tier-card tier-second">
+            <span class="tier-badge">Prioritas Kedua</span>
+            <strong>SDG 2 · SDG 6</strong>
+            <p>Kerentanan pangan dan air bersih yang terkonsentrasi pada kecamatan spesifik (Tawangmangu, Ngargoyoso, Colomadu).</p>
+          </div>
+          <div class="glass-card tier-card tier-support">
+            <span class="tier-badge">Pendukung</span>
+            <strong>SDG 7 · SDG 12</strong>
+            <p>Agenda efisiensi energi serta konsumsi dan produksi yang bertanggung jawab lintas sektor industri/pertanian.</p>
+          </div>
+        </div>
+
+        <!-- Grid Ikon Bulat SDG Interaktif -->
+        <div class="sdg-badges-grid reveal" id="sdg-badges-grid" aria-label="Ikon SDGs interaktif Kabupaten Karanganyar">
+          <!-- Dirender dinamis oleh script.js -->
+        </div>
+
+        <!-- Detail Hover/Klik SDG -->
+        <div class="glass-card sdg-inspector reveal" id="sdg-inspector" aria-live="polite">
+          Arahkan kursor atau klik salah satu ikon SDG di atas untuk melihat keterkaitannya dengan muatan KLHS di Kabupaten Karanganyar.
+        </div>
+
+        <!-- Tabel Pemetaan 6 Muatan -> SDGs -->
+        <div class="vista-window table-window reveal">
+          <div class="vista-titlebar">
+            <div class="vista-title">
+              <span class="titlebar-icon" aria-hidden="true">◎</span>
+              Matriks Pemetaan 6 Muatan KLHS → Tujuan Pembangunan Berkelanjutan (SDGs)
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="aero-table">
+              <thead>
+                <tr>
+                  <th>Muatan KLHS</th>
+                  <th>SDGs Terkait</th>
+                  <th>Keterangan untuk Kabupaten Karanganyar</th>
+                </tr>
+              </thead>
+              <tbody id="sdg-table-body">
+                <!-- Dirender dinamis oleh script.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION G — Rekomendasi Prioritas Lintas Muatan -->
+    <section class="section" id="rekomendasi" aria-labelledby="heading-rek">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">SECTION G · TINDAK LANJUT KEBIJAKAN</span>
+          <h2 id="heading-rek" class="section-title">7 Rekomendasi Prioritas Lintas Muatan</h2>
+          <p class="section-desc">Disarikan dari temuan DDDTLH sebagai muatan dengan data kuantitatif paling lengkap, sekaligus menguatkan lima muatan KLHS lainnya.</p>
+        </div>
+
+        <div class="recs-grid" id="recs-grid">
+          <!-- Dirender dinamis oleh script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION H — Kesimpulan -->
+    <section class="section" id="kesimpulan" aria-labelledby="heading-kesimpulan">
+      <div class="container">
+        <div class="vista-window conclusion-window reveal">
+          <div class="vista-titlebar">
+            <div class="vista-title">
+              <span class="titlebar-icon" aria-hidden="true">✓</span>
+              SECTION H · Kesimpulan Sintesis KLHS Kabupaten Karanganyar 2025–2029
+            </div>
+          </div>
+          <div class="vista-body conclusion-body">
+            <h2 id="heading-kesimpulan" class="conclusion-title">Agregat Aman, Kerentanan Spasial Nyata</h2>
+            <p class="conclusion-lead">
+              Keenam muatan KLHS dalam RPJMD Kabupaten Karanganyar 2025–2029 menunjukkan pola yang konsisten: secara agregat kabupaten berada dalam batas aman, namun secara spasial dan sektoral menyimpan kerentanan nyata pada kecamatan perbukitan tertentu (<strong>Ngargoyoso, Tawangmangu, Jatiyoso</strong>) dan kecamatan perkotaan padat (<strong>Colomadu, Jaten, Tasikmadu</strong>).
+            </p>
+            <div class="conclusion-pills">
+              <span><strong>DDDTLH</strong> menurun akibat alih fungsi lahan &amp; permukiman</span>
+              <span><strong>RESIKO</strong> bencana masih tinggi meski tren membaik</span>
+              <span><strong>JE</strong> penyedia pangan melemah di titik defisit DDDT</span>
+              <span><strong>SDA</strong> efisiensi membaik namun rentan naik kembali</span>
+              <span><strong>PI</strong> emisi GRK &amp; cuaca ekstrem meningkat</span>
+              <span><strong>KEHATI</strong> tertekan di kawasan konservasi kelas VI–VII</span>
+            </div>
+            <p class="conclusion-closing">
+              Keenam muatan ini saling mengunci dalam satu simpul (<em>nexus</em>) spasial yang sama sehingga menuntut <strong>pendekatan terintegrasi lintas sektor</strong>. Keberhasilan RPJMD 2025–2029 bergantung pada penerjemahan rekomendasi KLHS menjadi <strong>target terukur per kecamatan, program lintas sektor, dan penguatan kapasitas kelembagaan</strong> — bukan sekadar keselarasan normatif.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="aero-footer">
+    <div class="container footer-inner">
+      <div class="chrome-footer-title" aria-label="Karanganyar 2025-2029">KARANGANYAR 2025–2029</div>
+
+      <div class="footer-grid">
+        <div class="glass-card footer-box">
+          <h3>Sumber Referensi</h3>
+          <ul>
+            <li>Peraturan Daerah Kabupaten Karanganyar Nomor 5 Tahun 2025 tentang RPJMD Tahun 2025–2029 (lampiran teknokratik Bab II).</li>
+            <li>Peraturan Menteri Dalam Negeri Nomor 7 Tahun 2018 tentang Pembuatan dan Pelaksanaan KLHS dalam Penyusunan RPJMD.</li>
+            <li>Dokumen Daya Dukung dan Daya Tampung Lingkungan Hidup (D3TLH) Kabupaten Karanganyar Tahun 2022 (sebagaimana dikutip dalam lampiran RPJMD).</li>
+            <li>Peraturan Menteri Lingkungan Hidup Nomor 17 Tahun 2009 tentang Pedoman Penentuan Daya Dukung Lingkungan Hidup dalam Penataan Ruang Wilayah.</li>
+            <li>Rencana Aksi Daerah Tujuan Pembangunan Berkelanjutan (RAD TPB/SDGs).</li>
+          </ul>
+        </div>
+
+        <div class="glass-card footer-box footer-identity">
+          <h3>Identitas Penyusun</h3>
+          <p class="fi-course">Tugas Individu — Analisis Muatan KLHS</p>
+          <dl class="fi-list">
+            <div><dt>Nama</dt><dd>Armi Khasanah</dd></div>
+            <div><dt>NIT</dt><dd>24335672</dd></div>
+            <div><dt>Kelas</dt><dd>L</dd></div>
+            <div><dt>Prodi</dt><dd>Diploma IV (D4) Pertanahan</dd></div>
+            <div><dt>Institusi</dt><dd>Politeknik Agraria STPN</dd></div>
+            <div><dt>Tahun</dt><dd>Tahun Akademik 2025/2026</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <p class="footer-bottom">
+        Infografis Web Interaktif Frutiger Aero · 6 Muatan KLHS Kabupaten Karanganyar · Dibangun dengan HTML5, CSS3, &amp; Vanilla JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Tooltip Mengambang -->
+  <div class="floating-tooltip" id="floating-tooltip" role="tooltip" hidden></div>
+
+  <!-- Modal Perbesar Peta -->
+  <div class="map-modal" id="map-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="map-modal-backdrop" id="map-modal-backdrop"></div>
+    <div class="vista-window map-modal-dialog">
+      <div class="vista-titlebar">
+        <div class="vista-title" id="modal-title">Peta Administrasi Kabupaten Karanganyar (PetaAdminKra.png)</div>
+        <div class="vista-controls">
+          <button type="button" class="win-btn win-close" id="btn-close-modal" aria-label="Tutup pratinjau peta">×</button>
+        </div>
+      </div>
+      <div class="map-modal-content">
+        <img src="PetaAdminKra.png" alt="Tampilan penuh Peta Administrasi Kabupaten Karanganyar" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Tombol Back-to-Top Glossy -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Kembali ke bagian atas halaman" title="Kembali ke atas">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
